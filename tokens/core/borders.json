@@ -1,0 +1,48 @@
+{
+  "core": {
+    "borders": {
+      "radius": {
+        "none": {
+          "value": "0",
+          "type": "borderRadius"
+        },
+        "sm": {
+          "value": "4",
+          "type": "borderRadius"
+        },
+        "md": {
+          "value": "8",
+          "type": "borderRadius"
+        },
+        "lg": {
+          "value": "12",
+          "type": "borderRadius"
+        },
+        "xl": {
+          "value": "16",
+          "type": "borderRadius"
+        },
+        "full": {
+          "value": "9999",
+          "type": "borderRadius",
+          "description": "Fully rounded (pill shape)"
+        }
+      },
+      "width": {
+        "thin": {
+          "value": "1",
+          "type": "borderWidth"
+        },
+        "medium": {
+          "value": "2",
+          "type": "borderWidth"
+        },
+        "thick": {
+          "value": "4",
+          "type": "borderWidth"
+        }
+      }
+    }
+  }
+}
+

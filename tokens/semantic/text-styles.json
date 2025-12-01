@@ -1,0 +1,123 @@
+{
+  "semantic": {
+    "typography": {
+      "heading": {
+        "display": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.display}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.bold}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.tight}",
+            "type": "lineHeight"
+          }
+        },
+        "h1": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.xxxl}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.bold}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.tight}",
+            "type": "lineHeight"
+          }
+        },
+        "h2": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.xxl}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.bold}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.tight}",
+            "type": "lineHeight"
+          }
+        },
+        "h3": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.xl}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.semibold}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.normal}",
+            "type": "lineHeight"
+          }
+        }
+      },
+      "body": {
+        "large": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.lg}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.regular}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.normal}",
+            "type": "lineHeight"
+          }
+        },
+        "regular": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.md}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.regular}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.normal}",
+            "type": "lineHeight"
+          }
+        },
+        "small": {
+          "fontSize": {
+            "value": "{core.typography.fontSizes.sm}",
+            "type": "fontSize"
+          },
+          "fontWeight": {
+            "value": "{core.typography.fontWeights.regular}",
+            "type": "fontWeight"
+          },
+          "lineHeight": {
+            "value": "{core.typography.lineHeights.normal}",
+            "type": "lineHeight"
+          }
+        }
+      },
+      "caption": {
+        "fontSize": {
+          "value": "{core.typography.fontSizes.xs}",
+          "type": "fontSize"
+        },
+        "fontWeight": {
+          "value": "{core.typography.fontWeights.regular}",
+          "type": "fontWeight"
+        },
+        "lineHeight": {
+          "value": "{core.typography.lineHeights.normal}",
+          "type": "lineHeight"
+        }
+      }
+    }
+  }
+}
+

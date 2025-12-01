@@ -1,0 +1,67 @@
+{
+  "components": {
+    "card": {
+      "default": {
+        "background": {
+          "value": "{semantic.colors.background.primary}",
+          "type": "color"
+        },
+        "borderColor": {
+          "value": "{semantic.colors.border.default}",
+          "type": "color"
+        },
+        "borderWidth": {
+          "value": "{core.borders.width.thin}",
+          "type": "borderWidth"
+        },
+        "borderRadius": {
+          "value": "{core.borders.radius.lg}",
+          "type": "borderRadius"
+        },
+        "padding": {
+          "value": "{core.spacing.lg}",
+          "type": "spacing"
+        },
+        "shadowColor": {
+          "value": "{core.colors.black}",
+          "type": "color"
+        },
+        "shadowOpacity": {
+          "value": "0.1",
+          "type": "opacity"
+        },
+        "shadowRadius": {
+          "value": "8",
+          "type": "number"
+        }
+      },
+      "elevated": {
+        "background": {
+          "value": "{semantic.colors.background.primary}",
+          "type": "color"
+        },
+        "borderRadius": {
+          "value": "{core.borders.radius.lg}",
+          "type": "borderRadius"
+        },
+        "padding": {
+          "value": "{core.spacing.lg}",
+          "type": "spacing"
+        },
+        "shadowColor": {
+          "value": "{core.colors.black}",
+          "type": "color"
+        },
+        "shadowOpacity": {
+          "value": "0.15",
+          "type": "opacity"
+        },
+        "shadowRadius": {
+          "value": "16",
+          "type": "number"
+        }
+      }
+    }
+  }
+}
+

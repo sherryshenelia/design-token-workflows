@@ -1,0 +1,89 @@
+{
+  "core": {
+    "typography": {
+      "fontFamilies": {
+        "primary": {
+          "value": "System",
+          "type": "fontFamily",
+          "description": "System default font"
+        },
+        "monospace": {
+          "value": "Courier",
+          "type": "fontFamily"
+        }
+      },
+      "fontSizes": {
+        "xs": {
+          "value": "12",
+          "type": "fontSize"
+        },
+        "sm": {
+          "value": "14",
+          "type": "fontSize"
+        },
+        "md": {
+          "value": "16",
+          "type": "fontSize",
+          "description": "Base font size"
+        },
+        "lg": {
+          "value": "18",
+          "type": "fontSize"
+        },
+        "xl": {
+          "value": "20",
+          "type": "fontSize"
+        },
+        "xxl": {
+          "value": "24",
+          "type": "fontSize"
+        },
+        "xxxl": {
+          "value": "32",
+          "type": "fontSize"
+        },
+        "display": {
+          "value": "48",
+          "type": "fontSize"
+        }
+      },
+      "fontWeights": {
+        "light": {
+          "value": "300",
+          "type": "fontWeight"
+        },
+        "regular": {
+          "value": "400",
+          "type": "fontWeight"
+        },
+        "medium": {
+          "value": "500",
+          "type": "fontWeight"
+        },
+        "semibold": {
+          "value": "600",
+          "type": "fontWeight"
+        },
+        "bold": {
+          "value": "700",
+          "type": "fontWeight"
+        }
+      },
+      "lineHeights": {
+        "tight": {
+          "value": "1.2",
+          "type": "lineHeight"
+        },
+        "normal": {
+          "value": "1.5",
+          "type": "lineHeight"
+        },
+        "relaxed": {
+          "value": "1.75",
+          "type": "lineHeight"
+        }
+      }
+    }
+  }
+}
+

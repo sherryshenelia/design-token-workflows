@@ -1,0 +1,165 @@
+{
+  "core": {
+    "colors": {
+      "blue": {
+        "100": {
+          "value": "#E6F2FF",
+          "type": "color",
+          "description": "Lightest blue"
+        },
+        "200": {
+          "value": "#CCE5FF",
+          "type": "color"
+        },
+        "300": {
+          "value": "#99CCFF",
+          "type": "color"
+        },
+        "400": {
+          "value": "#66B3FF",
+          "type": "color"
+        },
+        "500": {
+          "value": "#0066CC",
+          "type": "color",
+          "description": "Primary blue"
+        },
+        "600": {
+          "value": "#0052A3",
+          "type": "color"
+        },
+        "700": {
+          "value": "#004C99",
+          "type": "color"
+        },
+        "800": {
+          "value": "#003D7A",
+          "type": "color"
+        },
+        "900": {
+          "value": "#003366",
+          "type": "color",
+          "description": "Darkest blue"
+        }
+      },
+      "green": {
+        "100": {
+          "value": "#E6F7ED",
+          "type": "color"
+        },
+        "300": {
+          "value": "#80D9A3",
+          "type": "color"
+        },
+        "500": {
+          "value": "#00A651",
+          "type": "color",
+          "description": "Success green"
+        },
+        "700": {
+          "value": "#007A3D",
+          "type": "color"
+        },
+        "900": {
+          "value": "#005229",
+          "type": "color"
+        }
+      },
+      "red": {
+        "100": {
+          "value": "#FFE6E6",
+          "type": "color"
+        },
+        "300": {
+          "value": "#FF9999",
+          "type": "color"
+        },
+        "500": {
+          "value": "#CC0000",
+          "type": "color",
+          "description": "Error red"
+        },
+        "700": {
+          "value": "#990000",
+          "type": "color"
+        },
+        "900": {
+          "value": "#660000",
+          "type": "color"
+        }
+      },
+      "yellow": {
+        "100": {
+          "value": "#FFF9E6",
+          "type": "color"
+        },
+        "300": {
+          "value": "#FFEB99",
+          "type": "color"
+        },
+        "500": {
+          "value": "#FFCC00",
+          "type": "color",
+          "description": "Warning yellow"
+        },
+        "700": {
+          "value": "#CC9900",
+          "type": "color"
+        },
+        "900": {
+          "value": "#996600",
+          "type": "color"
+        }
+      },
+      "gray": {
+        "100": {
+          "value": "#F5F5F5",
+          "type": "color",
+          "description": "Lightest gray"
+        },
+        "200": {
+          "value": "#E0E0E0",
+          "type": "color"
+        },
+        "300": {
+          "value": "#BDBDBD",
+          "type": "color"
+        },
+        "400": {
+          "value": "#9E9E9E",
+          "type": "color"
+        },
+        "500": {
+          "value": "#757575",
+          "type": "color"
+        },
+        "600": {
+          "value": "#616161",
+          "type": "color"
+        },
+        "700": {
+          "value": "#424242",
+          "type": "color"
+        },
+        "800": {
+          "value": "#2B2B2B",
+          "type": "color"
+        },
+        "900": {
+          "value": "#212121",
+          "type": "color",
+          "description": "Darkest gray"
+        }
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "type": "color"
+      },
+      "black": {
+        "value": "#000000",
+        "type": "color"
+      }
+    }
+  }
+}
+

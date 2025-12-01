@@ -1,0 +1,33 @@
+{
+  "name": "design-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens workflow from Figma to native iOS and Android",
+  "main": "index.js",
+  "scripts": {
+    "build-tokens": "node scripts/build.js",
+    "build-tokens:ios": "node scripts/build.js --platform=ios",
+    "build-tokens:android": "node scripts/build.js --platform=android",
+    "validate-tokens": "node scripts/validate.js",
+    "clean": "rm -rf output/ios/* output/android/*",
+    "watch": "nodemon --watch tokens --exec 'npm run build-tokens'"
+  },
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "figma",
+    "ios",
+    "android",
+    "style-dictionary"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "style-dictionary": "^3.8.0",
+    "glob": "^10.3.10",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
+

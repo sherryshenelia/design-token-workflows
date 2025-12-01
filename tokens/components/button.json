@@ -1,0 +1,147 @@
+{
+  "components": {
+    "button": {
+      "primary": {
+        "background": {
+          "value": "{semantic.colors.brand.primary}",
+          "type": "color"
+        },
+        "backgroundHover": {
+          "value": "{semantic.colors.brand.primaryDark}",
+          "type": "color"
+        },
+        "textColor": {
+          "value": "{semantic.colors.text.inverse}",
+          "type": "color"
+        },
+        "paddingHorizontal": {
+          "value": "{core.spacing.lg}",
+          "type": "spacing"
+        },
+        "paddingVertical": {
+          "value": "{core.spacing.md}",
+          "type": "spacing"
+        },
+        "borderRadius": {
+          "value": "{core.borders.radius.md}",
+          "type": "borderRadius"
+        },
+        "fontSize": {
+          "value": "{core.typography.fontSizes.md}",
+          "type": "fontSize"
+        },
+        "fontWeight": {
+          "value": "{core.typography.fontWeights.semibold}",
+          "type": "fontWeight"
+        }
+      },
+      "secondary": {
+        "background": {
+          "value": "{semantic.colors.background.secondary}",
+          "type": "color"
+        },
+        "backgroundHover": {
+          "value": "{semantic.colors.background.tertiary}",
+          "type": "color"
+        },
+        "textColor": {
+          "value": "{semantic.colors.brand.primary}",
+          "type": "color"
+        },
+        "borderColor": {
+          "value": "{semantic.colors.brand.primary}",
+          "type": "color"
+        },
+        "borderWidth": {
+          "value": "{core.borders.width.medium}",
+          "type": "borderWidth"
+        },
+        "paddingHorizontal": {
+          "value": "{core.spacing.lg}",
+          "type": "spacing"
+        },
+        "paddingVertical": {
+          "value": "{core.spacing.md}",
+          "type": "spacing"
+        },
+        "borderRadius": {
+          "value": "{core.borders.radius.md}",
+          "type": "borderRadius"
+        },
+        "fontSize": {
+          "value": "{core.typography.fontSizes.md}",
+          "type": "fontSize"
+        },
+        "fontWeight": {
+          "value": "{core.typography.fontWeights.semibold}",
+          "type": "fontWeight"
+        }
+      },
+      "text": {
+        "background": {
+          "value": "transparent",
+          "type": "color"
+        },
+        "textColor": {
+          "value": "{semantic.colors.brand.primary}",
+          "type": "color"
+        },
+        "textColorHover": {
+          "value": "{semantic.colors.brand.primaryDark}",
+          "type": "color"
+        },
+        "paddingHorizontal": {
+          "value": "{core.spacing.md}",
+          "type": "spacing"
+        },
+        "paddingVertical": {
+          "value": "{core.spacing.sm}",
+          "type": "spacing"
+        },
+        "fontSize": {
+          "value": "{core.typography.fontSizes.md}",
+          "type": "fontSize"
+        },
+        "fontWeight": {
+          "value": "{core.typography.fontWeights.medium}",
+          "type": "fontWeight"
+        }
+      },
+      "destructive": {
+        "background": {
+          "value": "{semantic.colors.status.error}",
+          "type": "color"
+        },
+        "backgroundHover": {
+          "value": "{core.colors.red.700}",
+          "type": "color"
+        },
+        "textColor": {
+          "value": "{semantic.colors.text.inverse}",
+          "type": "color"
+        },
+        "paddingHorizontal": {
+          "value": "{core.spacing.lg}",
+          "type": "spacing"
+        },
+        "paddingVertical": {
+          "value": "{core.spacing.md}",
+          "type": "spacing"
+        },
+        "borderRadius": {
+          "value": "{core.borders.radius.md}",
+          "type": "borderRadius"
+        },
+        "fontSize": {
+          "value": "{core.typography.fontSizes.md}",
+          "type": "fontSize"
+        },
+        "fontWeight": {
+          "value": "{core.typography.fontWeights.semibold}",
+          "type": "fontWeight"
+        }
+      }
+    }
+  }
+}
+
